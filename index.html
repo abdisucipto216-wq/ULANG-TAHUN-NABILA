@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe2ec">
+  <title>Happy Birthday, Nabila! 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <main>
+    <section class="gate" id="gate">
+      <div class="gate-card">
+        <div class="sparkle">♡ ✨ ♡</div>
+        <p class="eyebrow">A little surprise for</p>
+        <h1>Nabila Anazani</h1>
+        <p class="muted">Ada sesuatu yang spesial buat kamu.<br>Masukkan tanggal jadian kita yaa 💗</p>
+        <form id="passwordForm">
+          <input id="passwordInput" type="password" inputmode="numeric" placeholder="DDMMYYYY" maxlength="8" autocomplete="off" required>
+          <button type="submit">Buka kejutan ♡</button>
+        </form>
+        <p class="error" id="errorMsg"></p>
+        <small>Petunjuk: hari istimewa kita ✨</small>
+      </div>
+    </section>
+
+    <section class="welcome hidden" id="welcome">
+      <div class="welcome-card">
+        <div class="envelope">💌</div>
+        <p class="eyebrow">For my favorite person</p>
+        <h1>Happy Birthday,<br><span>Nabila!</span></h1>
+        <p>Hari ini ada kejutan kecil yang aku siapkan khusus buat kamu.</p>
+        <button id="openButton">Buka suratnya 💗</button>
+      </div>
+    </section>
+
+    <div id="site" class="hidden">
+      <nav>
+        <a class="brand" href="#home">For Nabila ♡</a>
+        <div class="navlinks">
+          <a href="#home">Home</a><a href="#memories">Foto</a><a href="#story">Cerita</a><a href="#letter">Surat</a>
+        </div>
+      </nav>
+
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">A special day for someone special</p>
+          <h1>Happy Birthday,<br><span>Nabila Anazani</span> ♡</h1>
+          <p class="lead">Semoga hari-harimu selalu dipenuhi kebahagiaan, hal-hal baik, dan alasan untuk tersenyum.</p>
+          <a class="primary-link" href="#letter">Ada pesan buat kamu ↓</a>
+        </div>
+        <div class="hero-art">
+          <div class="photo-frame hero-frame">
+            <img src="assets/foto/foto1.jpg" alt="Foto kita" onerror="this.src='https://placehold.co/600x700/ffdce8/aa5575?text=Masukkan+foto1.jpg'">
+          </div>
+          <span class="float-heart heart-one">♡</span><span class="float-heart heart-two">♥</span>
+        </div>
+      </section>
+
+      <section class="section memories" id="memories">
+        <p class="eyebrow">Little pieces of us</p>
+        <h2>Kenangan Kita 📸</h2>
+        <p class="section-intro">Beberapa momen yang ingin selalu aku ingat.</p>
+        <div class="gallery">
+          <figure><img src="assets/foto/foto1.jpg" alt="Kenangan kita 1" onerror="this.src='https://placehold.co/600x700/ffdce8/aa5575?text=Foto+1'"><figcaption>Our favorite moment ♡</figcaption></figure>
+          <figure><img src="assets/foto/foto2.jpg" alt="Kenangan kita 2" onerror="this.src='https://placehold.co/600x700/ffe8d9/aa5575?text=Foto+2'"><figcaption>Little memories</figcaption></figure>
+          <figure><img src="assets/foto/foto3.jpg" alt="Kenangan kita 3" onerror="this.src='https://placehold.co/600x700/e9ddff/805b9c?text=Foto+3'"><figcaption>Always you</figcaption></figure>
+        </div>
+        <p class="hint">Ganti foto contoh dengan foto kalian di folder <b>assets/foto</b>.</p>
+      </section>
+
+      <section class="section story" id="story">
+        <p class="eyebrow">From then until now</p>
+        <h2>Cerita Kita 💞</h2>
+        <div class="timeline">
+          <article><span>Awal cerita</span><h3>Waktu main polisi maling</h3><p>Siapa sangka, dari permainan sederhana itu ternyata jadi awal cerita yang berarti sampai sekarang.</p></article>
+          <article><span>Kenangan manis</span><h3>Pasar malam 🎡</h3><p>Salah satu kenangan sederhana yang selalu punya tempat tersendiri. Bukan soal tempatnya, tapi karena ada kamu di sana.</p></article>
+          <article><span>29 Juni 2019</span><h3>Hari kita mulai bersama</h3><p>Sejak hari itu, kita mulai menulis cerita berdua. Terima kasih sudah menjadi bagian dari perjalanan ini.</p></article>
+          <article><span>Hari ini dan seterusnya</span><h3>Masih banyak cerita menunggu</h3><p>Semoga kita terus punya alasan untuk tertawa, saling mendukung, dan membuat kenangan baru.</p></article>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="letter">
+        <p class="eyebrow">A message from my heart</p>
+        <h2>Surat Kecil Untukmu 💌</h2>
+        <div class="letter">
+          <p>Untuk Nabila tersayang,</p>
+          <p>Selamat ulang tahun yaa. Semoga di umur yang baru ini, semua hal baik semakin dekat sama kamu. Semoga kamu selalu sehat, bahagia, dimudahkan dalam setiap urusan, dan semua harapan yang sedang kamu perjuangkan bisa tercapai.</p>
+          <p>Terima kasih sudah hadir dalam hidup aku. Dari awal kita kenal waktu main polisi maling, sampai semua cerita dan kenangan yang sudah kita lewati, aku bersyukur bisa mengenal kamu sedekat ini.</p>
+          <p>Aku mungkin belum selalu sempurna, tapi aku akan terus belajar jadi seseorang yang lebih baik. Semoga kita bisa terus saling menjaga, saling mengerti, dan membuat banyak kenangan indah lagi.</p>
+          <p class="signature">With love,<br>orang yang selalu sayang kamu ♡</p>
+        </div>
+      </section>
+
+      <section class="wish section">
+        <div class="cake">🎂</div>
+        <h2>Make a wish, birthday girl!</h2>
+        <p>Pejamkan mata sebentar, lalu buat satu harapan terbaikmu.</p>
+        <button id="wishButton">Aku sudah buat harapan ✨</button>
+        <p id="wishMessage" class="wish-message"></p>
+      </section>
+
+      <footer>
+        <p>Dibuat dengan banyak cinta untuk Nabila Anazani ♡</p>
+        <p class="footer-date">Since 29.06.2019 — and still counting.</p>
+      </footer>
+    </div>
+  </main>
+
+  <audio id="music" loop>
+    <source src="assets/music/lagu.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-button hidden" id="musicButton" aria-label="Putar atau jeda musik">♫ Musik</button>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--pink:#f4a9c2;--deep:#b94f78;--ink:#553747;--soft:#fff5f8;--cream:#fffaf7}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;color:var(--ink);background:var(--soft);overflow-x:hidden}
+button,input{font:inherit}
+button,.primary-link{border:0;border-radius:999px;background:var(--deep);color:white;padding:13px 25px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px #b94f7830;transition:.2s}
+button:hover,.primary-link:hover{transform:translateY(-2px);background:#a83d67}
+.hidden{display:none!important}
+.gate,.welcome{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 20% 20%,#ffe0eb,transparent 35%),radial-gradient(circle at 80% 80%,#f8d9eb,transparent 35%),#fff7fa}
+.gate-card,.welcome-card{width:min(100%,470px);padding:42px 30px;text-align:center;background:#ffffffd9;border:1px solid white;border-radius:30px;box-shadow:0 20px 60px #a94e7020;backdrop-filter:blur(10px)}
+.sparkle{font-size:30px;color:var(--deep);margin-bottom:18px}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800;color:#c16c8c;margin-bottom:12px}
+h1,h2{font-family:'Pacifico',cursive;font-weight:400}
+.gate h1,.welcome h1{font-size:clamp(35px,8vw,49px);color:var(--deep);line-height:1.35;margin:8px 0 14px}
+.muted,.welcome-card>p:not(.eyebrow){line-height:1.8;color:#896b79}
+#passwordForm{display:grid;gap:12px;margin:24px 0 10px}
+#passwordInput{padding:14px 18px;text-align:center;letter-spacing:5px;border:1px solid #edc4d2;border-radius:14px;outline:none;background:#fff9fb;color:var(--ink)}
+#passwordInput:focus{border-color:var(--deep)}
+.gate small{color:#a58a96}.error{min-height:18px;color:#c0395b;font-size:13px}
+.envelope{font-size:64px;margin-bottom:12px;animation:bob 2s infinite ease-in-out}
+.welcome-card button{margin-top:22px}
+nav{height:70px;padding:0 max(6vw,22px);display:flex;align-items:center;justify-content:space-between;background:#fffaf7eF;position:sticky;top:0;z-index:5;border-bottom:1px solid #f6dce5;backdrop-filter:blur(10px)}
+.brand{font-family:'Pacifico';color:var(--deep);font-size:21px;text-decoration:none}
+.navlinks{display:flex;gap:22px}.navlinks a{color:var(--ink);font-size:13px;font-weight:800;text-decoration:none}.navlinks a:hover{color:var(--deep)}
+.section{padding:90px max(8vw,24px)}
+.hero{min-height:620px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px;background:linear-gradient(135deg,#fff5f8,#ffe6ef)}
+.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.3;color:var(--ink)}.hero h1 span{color:var(--deep)}
+.lead{max-width:510px;line-height:1.9;color:#856a77;margin:22px 0 28px}
+.primary-link{display:inline-block;text-decoration:none}
+.hero-art{position:relative;display:flex;justify-content:center}
+.photo-frame{background:white;padding:13px 13px 42px;box-shadow:0 20px 50px #88425c25;transform:rotate(3deg);border-radius:5px}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-frame{width:min(100%,340px);height:420px}
+.float-heart{position:absolute;color:#d96e95;font-size:48px}.heart-one{top:5%;right:8%}.heart-two{bottom:4%;left:7%;font-size:35px}
+.memories,.letter-section{text-align:center;background:#fffaf7}
+h2{font-size:clamp(30px,4vw,43px);color:var(--deep);margin-bottom:10px}
+.section-intro{color:#967987;margin-bottom:30px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:950px;margin:35px auto 18px}
+.gallery figure{background:white;padding:10px 10px 17px;box-shadow:0 12px 35px #9f55701b;transform:rotate(-1deg);border-radius:8px}
+.gallery figure:nth-child(2){transform:rotate(2deg)}
+.gallery img{width:100%;height:300px;object-fit:cover;border-radius:4px}
+.gallery figcaption{font-family:'Pacifico';color:#a95a79;margin-top:12px}
+.hint{font-size:12px;color:#a38b96}
+.story{background:#fff0f5}.timeline{max-width:720px;margin:35px auto 0;border-left:2px solid #e8a9c0;padding-left:27px;text-align:left}
+.timeline article{position:relative;background:white;padding:22px 25px;border-radius:18px;margin-bottom:18px;box-shadow:0 8px 25px #9f557012}
+.timeline article:before{content:'♡';position:absolute;left:-42px;top:20px;color:var(--deep);font-size:22px;background:#fff0f5}
+.timeline span{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#c16c8c;font-weight:800}
+.timeline h3{margin:6px 0;color:#74465a}.timeline p{line-height:1.8;color:#8b7180}
+.letter{max-width:760px;margin:30px auto 0;text-align:left;padding:35px 38px;background:#fff0f5;border:1px solid #f5d3df;border-radius:18px;box-shadow:0 12px 35px #9f557012}
+.letter p{line-height:2;margin-bottom:16px}.signature{font-family:'Pacifico';color:var(--deep);font-size:19px}
+.wish{text-align:center;background:linear-gradient(135deg,#ffe7ef,#fff7fa)}
+.cake{font-size:65px;margin-bottom:12px}.wish p{color:#8b7180;margin:12px 0 22px}.wish-message{font-family:'Pacifico';color:var(--deep)!important;font-size:20px}
+footer{text-align:center;background:#75475b;color:#fff;padding:30px 20px;font-size:13px;line-height:2}.footer-date{color:#f7cbd9}
+.music-button{position:fixed;right:18px;bottom:18px;z-index:8;padding:11px 18px;background:#fff;color:var(--deep);border:1px solid #f2c4d4}
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:7}.heart-particle{position:absolute;bottom:-30px;color:#e98bab;animation:rise linear forwards;opacity:.8}
+@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+@keyframes bob{50%{transform:translateY(-9px) rotate(4deg)}}
+@media(max-width:760px){nav{height:auto;min-height:64px;align-items:flex-start;gap:8px;flex-direction:column;padding:12px 20px}.navlinks{gap:15px;flex-wrap:wrap}.navlinks a{font-size:12px}.hero{grid-template-columns:1fr;text-align:center;padding-top:65px}.hero-copy{order:1}.hero-art{order:2}.lead{margin-left:auto;margin-right:auto}.hero-frame{height:350px;width:270px}.section{padding:65px 22px}.gallery{grid-template-columns:1fr;max-width:380px}.gallery img{height:340px}.letter{padding:25px 22px}.gate-card,.welcome-card{padding:35px 22px}}
